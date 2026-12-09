@@ -60,3 +60,10 @@ Analyzed inventory and sales trends across five Las Vegas retail locations. Foun
 - Several stores had recurring low-stock alerts that cost sales
 
 📁 [View Project Details](./inventory-analysis)
+
+---
+
+### 💻 Other Projects
+- 🔒 [Secure SSL Server](https://github.com/DejPerk/secure-ssl-server) — Java, Spring Boot, security
+- ✈️ [Travlr Getaways](https://github.com/DejPerk/travlr-express) — Node.js, Express, Angular, MongoDB
+- 🐾 [Client-Server Data App](https://github.com/DejPerk/Client-Server-Development) — Python, MongoDB, Dash
